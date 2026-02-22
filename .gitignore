@@ -1,6 +1,6 @@
-# Data files (download from competition)
-*.parquet
-*.csv
+# Generated outputs
+submission*.parquet
+submission*.csv
 
 # Model artifacts
 catboost_info/
